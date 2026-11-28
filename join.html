@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>入会案内｜いちごみるく協会</title>
+<meta name="description" content="入会条件はたったひとつ、いちごみるくが好きであること。入会費0円・年会費0円・退会自由。デジタル会員証もつくれます。">
+<meta name="theme-color" content="#F4A7B9">
+<meta property="og:title" content="入会案内｜いちごみるく協会">
+<meta property="og:description" content="入会条件はたったひとつ、いちごみるくが好きであること。入会費0円・年会費0円・退会自由。デジタル会員証もつくれます。">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/emblem.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Yusei+Magic&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/common.js" defer></script>
+<script src="js/join.js" defer></script>
+<script src="js/card-render.js" defer></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main id="main">
+<section class="page-hero">
+  <img class="page-hero__deco page-hero__deco--l" src="img/glass.svg" alt="">
+  <img class="page-hero__deco page-hero__deco--r" src="img/berry-plain.svg" alt="">
+  <div class="wrap"><span class="eyebrow">JOIN US</span><h1 class="retro-h">あなたも今日から、<br>いちごみるく協会員！</h1><p>読んだ瞬間、入会完了。</p></div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow">
+    <div class="join-hero">
+      <div class="lead">
+        <p class="big-quote">入会条件は、たったひとつ。<br>いちごみるくが好きであること。</p>
+        <p>難しい審査はありません。<br>面接もありません。<br>履歴書も必要ありません。</p>
+        <p class="mb-0"><b>今日からあなたも、いちごみるく協会の仲間です！</b></p>
+      </div>
+      <div class="stamp" style="width:130px;height:130px">審査<b>なし</b>即日入会</div>
+    </div>
+    <div class="price-list">
+      <div class="price"><span>入会費</span><b>0円</b></div>
+      <div class="price"><span>年会費</span><b>0円</b></div>
+      <div class="price"><span>活動参加</span><b>自由</b></div>
+      <div class="price"><span>退会</span><b>いつでも</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--kinari">
+  <div class="wrap narrow">
+    <div class="section-head"><span class="eyebrow">HOW TO JOIN</span><h2 class="retro-h">入会の方法</h2></div>
+    <div class="act-grid">
+      <article class="act-card"><span class="act-card__no">その一</span><img src="img/icon-love.svg" alt=""><h3>いちごみるくを好きになる</h3><p>すでに好きなら、この時点で入会完了です。おめでとうございます！</p></article>
+      <article class="act-card"><span class="act-card__no">その二</span><img src="img/bottle.svg" alt=""><h3>会員証をつくる</h3><p>下の「会員証メーカー」で、自分だけの会員証をつくれます。（任意）</p></article>
+      <article class="act-card"><span class="act-card__no">その三</span><img src="img/glass.svg" alt=""><h3>いちごみるくを飲む</h3><p>これで立派な協会活動です。<br>今日も乾杯。</p></article>
+    </div>
+    <p class="center note mt-3">申込書の提出はありません。会員紹介ページへの掲載を希望する方は、<a href="contact.html">お問い合わせ</a>の連絡先からお知らせください。</p>
+  </div>
+</section>
+
+<section class="section section--pink" id="card">
+  <div class="wrap narrow">
+    <div class="frame" id="maker-box">
+      <h2 class="retro-h center" style="font-size:clamp(24px,4.4vw,34px)">デジタル会員証メーカー</h2>
+      <p class="center">ニックネームを入れるだけで、昭和レトロな会員証ができあがります。</p>
+      <form class="form" id="maker-form" novalidate>
+        <div class="field">
+          <label for="nickname">ニックネーム <span class="req">必須</span></label>
+          <input type="text" id="nickname" name="nickname" maxlength="20" required autocomplete="nickname" placeholder="例：いちごの人">
+          <small>入力した名前はどこにも送信されません。この端末の中だけで会員証をつくります。</small>
+        </div>
+        <div id="maker-msg" role="alert"></div>
+        <div class="center"><button class="btn btn--red" type="submit">🍓 会員証をつくる！</button></div>
+      </form>
+    </div>
+
+    <div id="maker-done" class="congrats mt-3" hidden>
+      <p class="congrats__title">入会おめでとうございます！</p>
+      <p class="lead">今日からあなたも立派な<br>いちごみるく協会員です！</p>
+      <div class="card-stage mt-2">
+        <canvas class="member-card-canvas" id="card-canvas" width="1120" height="700" role="img" aria-label="デジタル会員証"></canvas>
+        <div class="btn-row">
+          <button class="btn btn--red btn--sm" type="button" id="card-dl">会員証を画像で保存</button>
+          <button class="btn btn--cream btn--sm" type="button" id="card-redo">名前を変えてつくり直す</button>
+        </div>
+        <p class="note center">会員証はこの端末のブラウザに保存され、次にこのページを開いたときも表示されます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+</body>
+</html>

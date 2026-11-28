@@ -1,0 +1,21 @@
+title: いちごみるく図鑑｜いちごみるく協会
+desc: 協会員が飲んだ市販・喫茶店のいちごみるくを、甘さ・いちご感・ミルク感でレトロに紹介する商品図鑑。
+scripts: js/zukan.js
+---
+<section class="page-hero">
+  <img class="page-hero__deco page-hero__deco--l" src="img/bottle.svg" alt="">
+  <img class="page-hero__deco page-hero__deco--r" src="img/strawberry.svg" alt="">
+  <div class="wrap"><span class="eyebrow">CATALOG</span><h1 class="retro-h">いちごみるく図鑑</h1><p>協会員が実際に飲んだ、いちごみるくの記録帳。</p></div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="zukan-tools" id="zukan-tools" hidden>
+      <div class="field"><label for="zq" class="sr-only">商品名・メーカーで検索</label><input type="search" id="zq" placeholder="🔍 商品名・メーカーで検索"></div>
+      <div class="field"><label for="zsort" class="sr-only">並び順</label>
+        <select id="zsort"><option value="new">新しく載った順</option><option value="rec">おすすめ度順</option><option value="sweet">甘い順</option><option value="berry">いちご感順</option><option value="milk">ミルク感順</option></select></div>
+    </div>
+    <div id="zukan-list"><p class="loading">図鑑をめくっています…</p></div>
+    <p class="center note mt-3">📝 会員のみなさんが商品情報や感想を投稿できる機能は、今後追加予定です。<br>それまでは「<a href="contact.html">お問い合わせ</a>」から情報をお寄せください。</p>
+  </div>
+</section>

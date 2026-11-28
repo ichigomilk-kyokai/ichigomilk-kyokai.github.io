@@ -1,0 +1,128 @@
+title: いちごみるく協会｜いちごとミルクがあれば、人生はだいたい幸せ。
+desc: いちごみるく協会 公式ホームページ。いちごみるくを愛する人たちが楽しく集まる協会です。入会無料・年会費無料・活動は気が向いたとき。
+scripts: js/home.js,js/fun.js
+---
+<section class="hero">
+  <img class="hero__ill hero__ill--glass" src="img/glass.svg" alt="">
+  <img class="hero__ill hero__ill--bottle" src="img/bottle.svg" alt="">
+  <img class="hero__ill hero__ill--berry1" src="img/strawberry.svg" alt="">
+  <img class="hero__ill hero__ill--berry2" src="img/berry-plain.svg" alt="">
+  <div class="hero__stamp stamp">入会金<b>0円</b>年会費も</div>
+  <div class="hero__badge">活動頻度<br><span style="color:var(--red)">気が向いたとき</span></div>
+  <div class="wrap hero__inner">
+    <h1 class="hero__logo" data-logo><span class="sr-only">いちごみるく協会</span></h1>
+    <p class="hero__copy">いちごとミルクがあれば、<br>人生は<span class="dai"><em>だいたい</em></span>幸せ。</p>
+    <div class="hero__badges"></div>
+    <div class="hero__sub">
+      ようこそ、<strong>いちごみるく協会</strong>へ。<br>
+      ここは、いちごみるくを愛する人たちが集まる、<br class="pc">ちょっと不思議で、とっても平和な協会です。
+    </div>
+    <div class="btn-row">
+      <a class="btn btn--cream" href="about.html">☕ 協会について</a>
+      <a class="btn btn--red" href="join.html">🍓 入会する</a>
+      <a class="btn btn--mint" href="zukan.html">📖 いちごみるく図鑑を見る</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding:46px 0">
+  <div class="wrap">
+    <div class="hitokoto">
+      <img src="img/bottle.svg" alt="">
+      <p class="hitokoto__text"><b style="font-family:var(--f-head);font-weight:400;color:var(--red)">協会からのひとこと：</b><span data-hitokoto></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:20px">
+  <div class="wrap narrow">
+    <div class="section-head"><span class="eyebrow">NEWS</span><h2 class="retro-h">最新のお知らせ</h2></div>
+    <div class="menu-board">
+      <p class="menu-board__title">― 本日のお品書き ―</p>
+      <ul class="news-list" id="home-news"><li class="loading">お知らせを読み込み中…</li></ul>
+    </div>
+    <p class="center mt-2"><a class="btn btn--sm btn--cream" href="news.html">お知らせ・活動日記をもっと見る →</a></p>
+  </div>
+</section>
+
+<section class="section section--pink">
+  <div class="wrap intro-grid">
+    <div>
+      <span class="eyebrow">ABOUT</span>
+      <h2 class="retro-h retro-h--brown">そもそも、<br>いちごみるく協会って？</h2>
+      <div class="lead">
+        <p class="big-quote">いちごみるくが好き。<br>それ以上の理由が必要でしょうか？</p>
+        <p>特別な資格も、厳しい審査もありません。いちごみるくを好きな気持ちがあれば、それだけで立派な仲間です。</p>
+      </div>
+      <a class="btn" href="about.html">協会のことをもっと知る</a>
+    </div>
+    <div class="intro-grid__ill">
+      <span class="sticker">公式です！</span>
+      <img src="img/glass.svg" alt="いちごみるくのグラスのイラスト">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">ACTIVITY</span><h2 class="retro-h">私たちの主な活動</h2><p>どれも、ゆるく、おいしく。</p></div>
+    <div class="act-grid">
+      <article class="act-card"><span class="act-card__no">活動 其の一</span><img src="img/glass.svg" alt=""><h3>いちごみるくを飲む</h3><p>とにかく飲む。おいしく飲む。<br>それが基本活動。</p></article>
+      <article class="act-card"><span class="act-card__no">活動 其の二</span><img src="img/icon-talk.svg" alt=""><h3>いちごみるくを語る</h3><p>どの商品がおいしいか、どんな飲み方が最高かを語り合う。</p></article>
+      <article class="act-card"><span class="act-card__no">活動 其の三</span><img src="img/icon-search.svg" alt=""><h3>いちごみるくを探す</h3><p>スーパー、コンビニ、喫茶店で新たないちごみるくを発掘する。</p></article>
+    </div>
+    <p class="center mt-3"><a class="btn btn--cream" href="activities.html">活動をぜんぶ見る（全6種）</a></p>
+  </div>
+</section>
+
+<section class="section section--stripe">
+  <div class="wrap fun-grid">
+    <div class="fun-box">
+      <span class="sticker sticker--mint">毎日ひけます</span>
+      <h3 class="mt-1">今日のいちごみるく占い</h3>
+      <div class="omikuji" id="omikuji" aria-live="polite">ボタンを押して<br>今日の運勢を占おう！</div>
+      <button class="btn btn--red" type="button" id="omikuji-btn">🍓 占う！</button>
+    </div>
+    <div class="fun-box">
+      <span class="sticker">全5問</span>
+      <h3 class="mt-1">いちごみるく検定</h3>
+      <p>あなたのいちごみるく力を試してみませんか？<br>正解数に応じて、名誉ある称号を授与します。</p>
+      <img src="img/icon-record.svg" alt="" style="width:110px;margin:10px auto 18px">
+      <a class="btn btn--mint" href="fun.html#quiz">検定を受ける</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap greeting greeting--home">
+    <figure class="greeting__photo">
+      <span class="greeting__tape" aria-hidden="true"></span>
+      <img src="img/chairman.webp" alt="いちごを手に笑顔のいちごみるく協会 会長" width="1086" height="1448" loading="lazy">
+      <figcaption>いちごみるく協会 会長</figcaption>
+    </figure>
+    <div>
+      <span class="eyebrow">GREETING</span>
+      <h2 class="retro-h">会長挨拶</h2>
+      <div class="letter letter--short">
+        <p>皆さま、こんにちは。<br>このたびは、いちごみるく協会の公式ホームページをご覧いただき、誠にありがとうございます。</p>
+        <p>いちごの甘酸っぱさと、ミルクのまろやかさ。<br>この二つが出会うことで生まれる、あの何とも言えない幸せな味わい。</p>
+        <p>今日もどこかで、誰かがいちごみるくを飲んでいる。<br>その事実だけで、世界は少し平和になるのかもしれません。</p>
+        <p class="letter__toast">いちごとミルクに、今日も乾杯。</p>
+      </div>
+      <a class="btn mt-2" href="greeting.html">会長挨拶をすべて読む →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow">
+    <div class="frame center">
+      <span class="eyebrow">JOIN US</span>
+      <h2 class="retro-h">あなたも今日から、<br>いちごみるく協会員！</h2>
+      <p class="lead">入会条件は、たったひとつ。<br><b style="color:var(--red)">いちごみるくが好きであること。</b></p>
+      <ul class="no-list" style="justify-content:center"><li>審査</li><li>面接</li><li>履歴書</li></ul>
+      <p>入会したら、オリジナルの<b>デジタル会員証</b>もつくれます。</p>
+      <a class="btn btn--red" href="join.html">🍓 入会する（無料）</a>
+    </div>
+  </div>
+</section>

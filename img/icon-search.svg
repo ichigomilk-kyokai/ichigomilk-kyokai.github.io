@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></defs>
+<g filter="url(#w)" stroke="#4A2C21" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M74 78 L104 108" stroke-width="14"/><path d="M74 78 L104 108" stroke="#D7263D" stroke-width="8"/>
+<circle cx="50" cy="50" r="38" fill="#FFF6E5"/>
+<circle cx="50" cy="50" r="30" fill="#FFFFFF" fill-opacity=".7" stroke-width="2.4"/>
+<path d="M50 74 C34 66 26 52 30 42 C32 36 40 34 50 38 C60 34 68 36 70 42 C74 52 66 66 50 74Z" fill="#E23B4E" stroke-width="3"/>
+<path d="M42 37 L50 29 L58 37" fill="none" stroke="#3F8E63" stroke-width="3"/>
+<g fill="#FFE7A3" stroke="none"><ellipse cx="44" cy="50" rx="1.8" ry="2.6"/><ellipse cx="56" cy="50" rx="1.8" ry="2.6"/><ellipse cx="50" cy="60" rx="1.8" ry="2.6"/></g>
+<path d="M28 30 C32 24 38 20 44 19" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+</g></svg>

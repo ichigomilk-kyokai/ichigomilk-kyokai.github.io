@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 176"><defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></defs>
+<g filter="url(#w)" stroke="#4A2C21" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M34 22 L66 22 L66 44 C66 54 82 62 82 82 L82 156 C82 166 74 170 66 170 L34 170 C26 170 18 166 18 156 L18 82 C18 62 34 54 34 44Z" fill="#FFFDF7"/>
+<path d="M24 92 L76 92 L76 156 C76 162 72 164 66 164 L34 164 C28 164 24 162 24 156Z" fill="#FFF1F4" stroke="none"/>
+<rect x="18" y="96" width="64" height="44" fill="#F4A7B9"/>
+<circle cx="50" cy="118" r="15" fill="#FFF6E5"/>
+<path d="M50 130 C42 126 38 118 40 112 C41 108 45 107 50 109 C55 107 59 108 60 112 C62 118 58 126 50 130Z" fill="#E23B4E" stroke-width="2.4"/>
+<path d="M45 109 L50 104 L55 109" fill="none" stroke="#3F8E63" stroke-width="2.6"/>
+<path d="M26 66 C24 74 24 82 25 88" fill="none" stroke="#BFE3D0" stroke-width="5"/>
+<rect x="30" y="8" width="40" height="18" rx="5" fill="#F4A7B9"/>
+<path d="M30 20 L70 20" stroke="#D7263D" stroke-width="4"/>
+</g></svg>

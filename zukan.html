@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>いちごみるく図鑑｜いちごみるく協会</title>
+<meta name="description" content="協会員が飲んだ市販・喫茶店のいちごみるくを、甘さ・いちご感・ミルク感でレトロに紹介する商品図鑑。">
+<meta name="theme-color" content="#F4A7B9">
+<meta property="og:title" content="いちごみるく図鑑｜いちごみるく協会">
+<meta property="og:description" content="協会員が飲んだ市販・喫茶店のいちごみるくを、甘さ・いちご感・ミルク感でレトロに紹介する商品図鑑。">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/emblem.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Yusei+Magic&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/common.js" defer></script>
+<script src="js/zukan.js" defer></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main id="main">
+<section class="page-hero">
+  <img class="page-hero__deco page-hero__deco--l" src="img/bottle.svg" alt="">
+  <img class="page-hero__deco page-hero__deco--r" src="img/strawberry.svg" alt="">
+  <div class="wrap"><span class="eyebrow">CATALOG</span><h1 class="retro-h">いちごみるく図鑑</h1><p>協会員が実際に飲んだ、いちごみるくの記録帳。</p></div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="zukan-tools" id="zukan-tools" hidden>
+      <div class="field"><label for="zq" class="sr-only">商品名・メーカーで検索</label><input type="search" id="zq" placeholder="🔍 商品名・メーカーで検索"></div>
+      <div class="field"><label for="zsort" class="sr-only">並び順</label>
+        <select id="zsort"><option value="new">新しく載った順</option><option value="rec">おすすめ度順</option><option value="sweet">甘い順</option><option value="berry">いちご感順</option><option value="milk">ミルク感順</option></select></div>
+    </div>
+    <div id="zukan-list"><p class="loading">図鑑をめくっています…</p></div>
+    <p class="center note mt-3">📝 会員のみなさんが商品情報や感想を投稿できる機能は、今後追加予定です。<br>それまでは「<a href="contact.html">お問い合わせ</a>」から情報をお寄せください。</p>
+  </div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+</body>
+</html>

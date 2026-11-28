@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>おたのしみ（占い・検定）｜いちごみるく協会</title>
+<meta name="description" content="今日のいちごみるく占い、いちごみるく検定、協会からのひとこと。ゆるく遊んでいってください。">
+<meta name="theme-color" content="#F4A7B9">
+<meta property="og:title" content="おたのしみ（占い・検定）｜いちごみるく協会">
+<meta property="og:description" content="今日のいちごみるく占い、いちごみるく検定、協会からのひとこと。ゆるく遊んでいってください。">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/emblem.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Yusei+Magic&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/common.js" defer></script>
+<script src="js/fun.js" defer></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main id="main">
+<section class="page-hero">
+  <img class="page-hero__deco page-hero__deco--l" src="img/icon-love.svg" alt="">
+  <img class="page-hero__deco page-hero__deco--r" src="img/strawberry.svg" alt="">
+  <div class="wrap"><span class="eyebrow">FUN</span><h1 class="retro-h">おたのしみコーナー</h1><p>駄菓子屋の店先みたいに、ちょっと寄り道。</p></div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="fun-grid">
+      <div class="fun-box" id="uranai">
+        <span class="sticker sticker--mint">何回でもOK</span>
+        <h3 class="mt-1">今日のいちごみるく占い</h3>
+        <div class="omikuji" id="omikuji" aria-live="polite">ボタンを押して<br>今日の運勢を占おう！</div>
+        <button class="btn btn--red" type="button" id="omikuji-btn">🍓 占う！</button>
+      </div>
+      <div class="fun-box">
+        <span class="sticker">ランダム</span>
+        <h3 class="mt-1">協会からのひとこと</h3>
+        <div class="omikuji" id="hitokoto-box" aria-live="polite"><span data-hitokoto></span></div>
+        <button class="btn btn--mint" type="button" id="hitokoto-btn">もうひとこと</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--pink" id="quiz">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">EXAM</span><h2 class="retro-h">いちごみるく検定</h2><p>全5問。正解数で称号を授与します。</p></div>
+    <div class="fun-box quiz" id="quiz-box"></div>
+  </div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+</body>
+</html>
